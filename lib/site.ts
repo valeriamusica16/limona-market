@@ -2,7 +2,7 @@ export const SITE = {
   name: "Limona",
   fullName: "Limona Market",
   tagline: "Eat good · Feel better",
-  url: "https://limona-market.picayune-iridium-9ab.workers.dev",
+  url: "https://limona-market.vercel.app",
   description:
     "Brunch, almuerzo, postres y productos para llevar en Medellín, con ingredientes, alérgenos e información nutricional claros en cada plato.",
   city: "Medellín",
