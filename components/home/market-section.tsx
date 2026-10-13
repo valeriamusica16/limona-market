@@ -48,7 +48,7 @@ export function MarketSection() {
           </div>
           <div className="relative aspect-[4/3] overflow-hidden rounded-[2.5rem] bg-sage">
             <Image
-              src="/images/fotos/bagels-keto.jpg"
+              src="/images/fotos/bagels-keto.webp"
               alt="Bagels keto de harina de almendras rellenos, servidos con flores comestibles"
               fill
               sizes="(min-width: 1024px) 36rem, 100vw"

@@ -116,7 +116,7 @@ export function Hero() {
         <div className="relative mx-auto w-full max-w-[30rem]">
           <div className="relative aspect-[4/5] overflow-hidden rounded-t-[15rem] rounded-b-[2.5rem] border-[6px] border-background bg-peach-soft shadow-[0_40px_80px_-40px_rgb(116_56_48/0.6)]">
             <Image
-              src="/images/fotos/brunch-mesa-verde.jpg"
+              src="/images/fotos/brunch-mesa-verde.webp"
               alt="Mesa de brunch de Limona con bowls de açaí, waffles, tostadas y jugos"
               fill
               sizes="(min-width: 1024px) 30rem, 90vw"

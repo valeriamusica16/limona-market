@@ -11,6 +11,8 @@ import { getProduct, getSection, PRODUCTS, relatedProducts } from "@/lib/menu";
 import { defaultConfig, kcalOf, nutrientsFor } from "@/lib/nutrition";
 import { SITE } from "@/lib/site";
 
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return PRODUCTS.map((product) => ({ slug: product.slug }));
 }

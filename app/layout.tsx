@@ -25,7 +25,7 @@ const fraunces = Fraunces({
 const title = `${SITE.fullName} · ${SITE.tagline}`;
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.SITE_URL ?? "http://localhost:3000"),
+  metadataBase: new URL(process.env.SITE_URL ?? SITE.url),
   title: {
     default: title,
     template: `%s · ${SITE.name}`,

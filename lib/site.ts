@@ -2,6 +2,7 @@ export const SITE = {
   name: "Limona",
   fullName: "Limona Market",
   tagline: "Eat good · Feel better",
+  url: "https://limona-market.picayune-iridium-9ab.workers.dev",
   description:
     "Brunch, almuerzo, postres y productos para llevar en Medellín, con ingredientes, alérgenos e información nutricional claros en cada plato.",
   city: "Medellín",
@@ -39,7 +40,7 @@ export const LOCATIONS: readonly Location[] = [
     latitude: 6.1758638,
     longitude: -75.5673111,
     menuUrl: "https://menupp.co/limona/venue/hxJIIxGM5iDcU8jEBADc/menu/O02QBpKQTCstUHYamXvG",
-    photo: "/images/fotos/brindis.jpg",
+    photo: "/images/fotos/brindis.webp",
   },
   {
     id: "este",
@@ -50,7 +51,7 @@ export const LOCATIONS: readonly Location[] = [
     latitude: 6.1985754,
     longitude: -75.5567906,
     menuUrl: "https://menupp.co/limona/venue/OtMT1LTMTHGFseed8Te1/menu/3d6b3f30-1b6f-4faf-bb17-08d4707d4ec2",
-    photo: "/images/fotos/almuerzo-sopas.jpg",
+    photo: "/images/fotos/almuerzo-sopas.webp",
   },
 ];
 

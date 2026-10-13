@@ -60,7 +60,7 @@ export function Story() {
         <div className="relative mx-auto w-full max-w-xl pb-16 lg:pb-0">
           <div className="relative aspect-[5/6] w-[82%] overflow-hidden rounded-[2.5rem] bg-peach-soft">
             <Image
-              src="/images/fotos/brindis.jpg"
+              src="/images/fotos/brindis.webp"
               alt="Amigas brindando con jugos naturales frente a waffles y tostadas en Limona"
               fill
               sizes="(min-width: 1024px) 30rem, 80vw"
@@ -69,7 +69,7 @@ export function Story() {
           </div>
           <div className="absolute right-0 bottom-0 aspect-square w-[52%] overflow-hidden rounded-[2rem] border-[6px] border-cream bg-peach-soft lg:-bottom-10">
             <Image
-              src="/images/fotos/bowls-almuerzo.jpg"
+              src="/images/fotos/bowls-almuerzo.webp"
               alt="Bowls de almuerzo de Limona vistos desde arriba"
               fill
               sizes="(min-width: 1024px) 18rem, 50vw"
