@@ -1,0 +1,177 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --radius: 1rem;
+  --background: #fffaf5;
+  --foreground: #4a2420;
+  --card: #ffffff;
+  --card-foreground: #4a2420;
+  --popover: #ffffff;
+  --popover-foreground: #4a2420;
+  --primary: #743830;
+  --primary-foreground: #fff6ef;
+  --secondary: #fbe9dc;
+  --secondary-foreground: #4a2420;
+  --muted: #f8ede3;
+  --muted-foreground: #875d55;
+  --accent: #fbe9dc;
+  --accent-foreground: #4a2420;
+  --destructive: #b3261e;
+  --border: #f0dccd;
+  --input: #e8cdbb;
+  --ring: #e09c68;
+  --peach: #fcd4b8;
+  --peach-soft: #feeadb;
+  --apricot: #f0b478;
+  --tangerine: #e09c68;
+  --ember: #a8532a;
+  --sage: #a4b87c;
+  --sage-soft: #e6eed6;
+  --olive: #34421d;
+  --mint: #c8dcac;
+  --cream: #fff3e8;
+  --macro-protein: #743830;
+  --macro-carbs: #f0b478;
+  --macro-fat: #a4b87c;
+}
+
+@theme inline {
+  --font-sans: var(--font-rubik), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), ui-serif, Georgia, serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-peach: var(--peach);
+  --color-peach-soft: var(--peach-soft);
+  --color-apricot: var(--apricot);
+  --color-tangerine: var(--tangerine);
+  --color-ember: var(--ember);
+  --color-sage: var(--sage);
+  --color-sage-soft: var(--sage-soft);
+  --color-olive: var(--olive);
+  --color-mint: var(--mint);
+  --color-cream: var(--cream);
+  --color-macro-protein: var(--macro-protein);
+  --color-macro-carbs: var(--macro-carbs);
+  --color-macro-fat: var(--macro-fat);
+  --radius-sm: calc(var(--radius) - 6px);
+  --radius-md: calc(var(--radius) - 4px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --animate-marquee: marquee 48s linear infinite;
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-spin-slow: spin 28s linear infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(var(--float-rotate, 0deg));
+  }
+  50% {
+    transform: translate3d(0, -8px, 0) rotate(var(--float-rotate, 0deg));
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "lnum" 1;
+  }
+
+  ::selection {
+    background: var(--peach);
+    color: var(--primary);
+  }
+}
+
+@layer components {
+  .eyebrow {
+    font-size: 0.72rem;
+    line-height: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  .display {
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    line-height: 0.98;
+  }
+
+  .accent {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 400;
+    text-transform: none;
+    letter-spacing: -0.01em;
+  }
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility brand-mask {
+  background-color: currentColor;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  -webkit-mask-size: contain;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee,
+  .animate-float,
+  .animate-spin-slow {
+    animation: none;
+  }
+}
